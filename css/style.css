@@ -1,0 +1,353 @@
+/* ฟอนต์ */
+h1 {
+  font-family: 'Sriracha', cursive;
+  color: #2A4EA2;
+  font-size: 80px;   /* หัวข้อใหญ่สุด */
+  text-align: center;
+}
+
+h2 {
+  font-family: 'IBM Plex Sans Thai', sans-serif;
+  color: #241605;
+  font-size: 36px;
+  text-align: center;/* หัวข้อใหญ่สุด */
+           
+}
+h3 {
+  font-family: 'IBM Plex Sans Thai', sans-serif;
+  color: #241605;
+  text-align: center;
+  font-size: 40px;   /* หัวข้อใหญ่สุด */
+}
+
+h5 {
+  font-family: 'IBM Plex Sans Thai', sans-serif;
+  color: #000000;
+  text-align: center;
+  font-size: 40px;   /* หัวข้อใหญ่สุด */
+}
+
+p {
+    color: #241605;
+  font-family: 'IBM Plex Sans Thai', sans-serif;
+  font-size: 20px;
+}
+
+/* รีเซ็ตพื้นฐาน */
+body, html {
+  margin: 0;
+  padding: 0px;
+  height: 0px;
+  font-family: 'IBM Plex Sans Thai', sans-serif;
+  box-sizing: border-box;
+
+  background-color: #f6f4eb; /* ตัวอย่างสีครีมอ่อน */
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* กล่องนอกสุด */
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  
+}
+
+/* กล่องพื้นหลังเทา */
+.gray-background {
+  background-color: #c1e1f1; /*ฟ้า*/
+  width: 100%;
+  padding: 60px 0;
+ box-sizing: border-box; /* ให้ padding ไม่ทำให้ขนาดเกิน */
+ border-radius: 50px;           /* มุมโค้ง */
+margin: 0px auto 0;
+}
+
+
+
+
+
+
+/* กล่องเนื้อหาด้านใน */
+.inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 0 10px;
+  flex-wrap: wrap; /* สำคัญ: ให้ wrap เมื่อจอเล็ก */
+   
+  box-sizing: border-box; /* ให้ padding ไม่ทำให้ขนาดเกิน */
+}
+
+/* กล่องข้อความ */
+.text {
+  flex: 1 1 300px; /* ให้ยืด-หดได้ */
+  
+  box-sizing: border-box; /* ให้ padding ไม่ทำให้ขนาดเกิน */
+}
+
+.text-center {
+  text-align: center;
+}
+
+
+
+
+/* กล่องรูปภาพ */
+.image {
+ 
+  text-align: center;
+}
+
+.image img {
+  max-width: 100%;
+  height: auto;
+  display: inline-block;
+  max-height: 400px; /* จำกัดความสูงของรูป */
+  
+  box-sizing: border-box; /* ให้ padding ไม่ทำให้ขนาดเกิน */
+}
+
+
+
+
+
+
+/* ✅ Responsive สำหรับหน้าจอเล็กกว่า 768px */
+@media (max-width: 768px) {
+  .inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .text, .image {
+    flex: 1 1 100%;
+  }
+
+  h1 {
+    font-size: 1.8em;
+  }
+
+  h2 {
+    font-size: 1.2em;
+  }
+
+  p {
+    font-size: 1em;
+  }
+}
+
+
+
+
+
+
+
+
+
+.container {
+  max-width: 100%;
+  border-radius: 50px;           /* มุมโค้ง */
+  box-sizing: border-box; /* ให้ padding ไม่ทำให้ขนาดเกิน */
+  margin: 100px auto 0;
+}
+.video-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  border: 2px solid red;
+}
+.img-fluid {
+    display: block;   
+  max-width: 100%;
+  height: 90%;
+margin: 50px auto 0;  /* เว้น 50px ด้านบน, auto ซ้าย–ขวา */
+  border-radius: 50px;           /* มุมโค้ง */
+ 
+}
+.margin-bottom-150 {
+  margin-bottom: 150px;
+}
+
+
+.two-column-container {
+  display: flex;
+  gap: 50px; /* ระยะห่างระหว่างคอลัมน์ */
+}
+
+body {
+    margin-left: 100px;
+    margin-right: 100px;
+  }
+.my-div {
+  background-color: #ffffff;
+  
+}
+
+/* div {
+  border: 2px solid purple;
+} */
+.white-text {
+  color: #ffffff;
+}
+
+.brown-background {
+  background-color: #ffffff;
+  
+}
+
+
+
+
+
+
+.light-background {
+  background-color: #ffb0ca; /*ชมพู*/
+  margin-top: 50px; /* ให้กล่องครีมเว้นห่างจากด้านบน */
+  border-radius: 50px;
+  box-sizing: border-box;
+  
+}
+
+
+
+
+
+.benefit-box {
+  background-color: #c1e1f1;     /* สีฟ้า */
+  
+  border-radius: 16px;           /* มุมโค้ง */
+  padding: 30px;                 /* ระยะห่างข้างใน */
+  margin: 40px auto;             /* ระยะห่างจากด้านบน-ล่าง */
+  max-width: 900px;              /* จำกัดความกว้างให้อยู่กลางหน้า */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* เงาเบา ๆ */
+   margin-top: 100px;
+}
+
+.benefit-box h2 {
+  font-size: 28px;
+  color: #000000;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.benefit-box p {
+  font-size: 18px;
+  color: #000000;
+  line-height: 1.8;
+}
+
+
+
+.benefit-box2 {
+  background-color: #ffb0ca;     /* สีชมพู*/
+  
+  border-radius: 16px;           /* มุมโค้ง */
+  padding: 30px;                 /* ระยะห่างข้างใน */
+  margin: 40px auto;             /* ระยะห่างจากด้านบน-ล่าง */
+  max-width: 900px;              /* จำกัดความกว้างให้อยู่กลางหน้า */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* เงาเบา ๆ */
+   margin-top: 100px;
+}
+
+.benefit-box2 h2 {
+  font-size: 28px;
+  color: #000000;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.benefit-box2 p {
+  font-size: 18px;
+  color: #000000;
+  line-height: 1.8;
+}
+
+.social-icons img {
+    margin-right: 30px;
+  }
+
+
+.center-img {
+  display: flex;
+  justify-content: center; /* จัดแนวนอนให้อยู่กลาง */
+  align-items: center;     /* จัดแนวตั้งให้อยู่กลาง */
+  height: 100vh;           /* ให้สูงเท่าหน้าจอ */
+}
+
+.center-img img {
+  width: 1000px; /* ปรับขนาดรูปได้ตามต้องการ */
+  height: auto;
+}
+
+
+
+
+.carousel {
+    
+    overflow: hidden;
+  width: 6000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto; /* จัดกลางแนวนอน */
+  border-radius: 10px;
+
+}
+
+.wrap {
+
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1000px;
+    justify-items: stretch;
+    animation: slide 14s linear infinite;
+}
+
+.wrap img{
+    width: 450px;
+    height: 450px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+@keyframes slide {
+    to{
+        translate: calc(-8 * 450px);
+    }
+    
+}
+
+.card {
+  display: flex;               /* จัดรูปกับข้อความให้อยู่บรรทัดเดียว */
+  align-items: center;         /* จัดแนวตั้งตรงกลาง */
+  gap: 20px;                   /* ระยะห่างระหว่างรูปกับข้อความ */
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 60px;
+  max-width: 800px;            /* ความกว้างสูงสุดของ card */
+  margin: 50px auto;           /* จัดกลางหน้าเว็บ */
+  background: #c1e1f1;
+}
+
+.card-img {
+  width: 500px;                /* กำหนดขนาดรูป */
+  height: 500px;
+  object-fit: cover;           /* ครอบรูปไม่ให้บิดเบี้ยว */
+  border-radius: 50%;         /* มุมโค้ง */
+}
